@@ -1,0 +1,38 @@
+# github-ui-collector 的来源配置。改这里不需要改代码。
+# 所有调用都是 GitHub 公开接口 / 公开页面，免费；用已登录的 gh（不在仓库里存任何 token）。
+
+prefilter:
+  min_stars: 300            # trending 来源放宽到 50
+  min_stars_trending: 50
+  pushed_within_days: 240   # 最近有维护
+  require_license: true     # 没有许可的不推荐（NOASSERTION 允许，但会标注）
+  exclude_archived: true
+  exclude_forks: true
+  max_pool: 40              # 进入语义挑选的候选池上限
+  max_recommend: 8          # 每天推荐给维护者的上限（由编排 Agent 语义挑选）
+  ui_languages: [TypeScript, JavaScript, Svelte, Vue, Swift, Kotlin, Dart, Astro, CSS, HTML, MDX, Rust]
+
+search_queries:              # gh search repos，按最近更新排序后再按星过滤
+  - "topic:design-system"
+  - "topic:ui-kit"
+  - "topic:shadcn-ui"
+  - "topic:admin-dashboard"
+  - "topic:glassmorphism"
+  - "topic:swiftui app"
+  - "topic:chatbot-ui"
+  - "topic:ai-chat"
+  - "topic:dashboard-template"
+  - "topic:macos-app swiftui"
+  - "topic:jetpack-compose app"
+  - "topic:flutter-ui"
+  - "topic:landing-page template"
+  - "topic:erp"
+
+trending:                    # https://github.com/trending/<lang>?since=daily
+  languages: [typescript, svelte, vue, swift, kotlin, dart]
+
+awesome_lists:               # 只解析 README 里的 github.com/owner/name 链接
+  - birobirobiro/awesome-shadcn-ui
+  - alexpate/awesome-design-systems
+  - dkhamsing/open-source-ios-apps
+  - jaywcjlove/awesome-swift-macos-apps

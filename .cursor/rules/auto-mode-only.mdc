@@ -1,0 +1,9 @@
+---
+description: 本工作区的 Cursor 调用只允许 auto 模式
+alwaysApply: true
+---
+
+- 写作 / 拆解一律使用 Cursor `auto` 模式（`cursor-agent --model auto`）。
+- 禁止指定任何命名模型（gpt-*、claude-*、grok-*、composer-* 等）；也不要建议或尝试切换。
+- 若发现当前不是 auto，或 auto 额度用尽：停下并向调用方报告，不要换模型、不要改用其他 Agent CLI、不要开启 on-demand。
+- 不修改全局 Cursor / Codex 配置或模型路由。

@@ -1,0 +1,10 @@
+# 成品规格与证据的输出目录。
+# 可用命令行 --out 或环境变量 UI_SPEC_OUT 覆盖。
+output_root: ./output
+
+# 只读的源码克隆放在工具包外面，不要放进本仓库或输出目录。
+# 可用环境变量 UI_SPEC_SRC 覆盖。
+src_root: ~/ui-spec-src
+
+# 可选。默认使用本工具包的 config/taxonomy.md。
+# taxonomy: ./config/taxonomy.md

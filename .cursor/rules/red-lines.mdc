@@ -1,0 +1,12 @@
+---
+description: 拆解助手红线：引用源、不编造、不删除、不推送、不抢鼠标
+alwaysApply: true
+---
+
+- 每份规格必须有原文引用源（GitHub 仓库全名 + URL + 锁定 40 位 commit + 许可 + 查阅日期），与 frontmatter `sources` 一致。
+- 严格按 `SPEC-TEMPLATE.md` 写；标签只用 `config/taxonomy.md` 里的词；不编造，未知写「未实现」或「[?] 未观察到」。
+- 规格、证据写到输出目录的 `specs/`、`evidence/`；「怎么拆」的方法不要写进成品规格。
+- 源码克隆只读，且在工具包与输出目录之外。
+- 不删除任何文件；不 git push；除非调用你的编排 Agent 明确要求才 commit。
+- 不改全局配置；不打印密钥；不抢使用者的鼠标（用无头方式或带名字光标浮层）。
+- 不调用 codex / cursor-agent / claude 等其他 Agent CLI；不运行 `tools/run_breakdown.py`（那是编排方的调度器）。

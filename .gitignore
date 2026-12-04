@@ -1,0 +1,10 @@
+node_modules/
+.capture-lock/
+.DS_Store
+state/LOCK
+state/LOCK.local
+state/runs/
+state/pool-*.json
+__pycache__/
+output/specs/
+output/evidence/

@@ -1,0 +1,9 @@
+{
+  "name": "ui-spec-breakdown-tools",
+  "private": true,
+  "type": "module",
+  "description": "Capture screenshots + accessibility snapshots for UI breakdowns (uses a system Chrome via playwright-core).",
+  "dependencies": {
+    "playwright-core": "^1.57.0"
+  }
+}
